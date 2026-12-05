@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models"
+version: 1.0.0
+date-released: 2026-10-24
+license: Apache-2.0
+type: software
+repository-code: "https://github.com/Quibbler6/Sinkpruner"
+authors:
+  - family-names: Li
+    given-names: Shiyu
+  - family-names: Hu
+    given-names: Zi-Yuan
+  - family-names: Huang
+    given-names: Shijia
+  - family-names: Li
+    given-names: Yanyang
+  - family-names: Zhong
+    given-names: Yiwu
+  - family-names: Wang
+    given-names: Liwei
+preferred-citation:
+  type: conference-paper
+  title: "SinkPruner: Sink-Free Visual Token Pruning for Multimodal Large Language Models"
+  authors:
+    - family-names: Li
+      given-names: Shiyu
+    - family-names: Hu
+      given-names: Zi-Yuan
+    - family-names: Huang
+      given-names: Shijia
+    - family-names: Li
+      given-names: Yanyang
+    - family-names: Zhong
+      given-names: Yiwu
+    - family-names: Wang
+      given-names: Liwei
+  conference:
+    name: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+    city: Budapest
+    country: HU
+  year: 2026
+  month: 10
+  publisher:
+    name: Association for Computational Linguistics
+  start: 13776
+  end: 13799
+  doi: "10.18653/2026.findings-emnlp.657"
+  url: "https://aclanthology.org/2026.findings-emnlp.657/"

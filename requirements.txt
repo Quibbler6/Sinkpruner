@@ -1,0 +1,14 @@
+# SinkPruner evaluation stack (lmms-eval pipeline)
+# Install after `pip install -e .` (which pins torch/transformers via pyproject.toml)
+# NOTE: lmms-eval==0.2.0 officially pins datasets==2.16.1; we need datasets==3.6.0
+# for the arrow-cache route, so upgrade it in a separate step (see README):
+#   pip install "datasets==3.6.0"
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.37.2
+tokenizers==0.15.1
+lmms-eval==0.2.0
+numpy<2
+hf_transfer
+openpyxl
+pandas

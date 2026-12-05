@@ -1,0 +1,47 @@
+# Python
+__pycache__
+*.pyc
+*.egg-info
+dist
+
+# Log
+*.log
+*.log.*
+*.json
+*.jsonl
+
+# Data / weights / eval outputs (download per README, never commit)
+!**/alpaca-data-conversation.json
+playground
+models/
+data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Environments
+.venv/
+venv/
+
+# Editor
+.idea
+*.swp
+
+# Other
+.DS_Store
+wandb
+output
+
+checkpoints
+ckpts*
+
+.ipynb_checkpoints
+# *.ipynb
+
+# DevContainer
+!.devcontainer/*
+
+# Demo
+serve_images/
